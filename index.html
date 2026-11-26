@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07130f">
+  <meta name="description" content="ARENA PRO Mini Stadion — Buvaydada futbol maydonini onlayn band qiling.">
+  <title>ARENA PRO Mini Stadion | Stadion band qilish</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#top" aria-label="ARENA PRO bosh sahifa">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span class="brand-copy"><strong>ARENA <em>PRO</em></strong><small>MINI STADION</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Asosiy navigatsiya">
+        <a class="nav-link active" href="#booking">Stadion band qilish</a>
+        <a class="nav-link" href="#location">Lokatsiya</a>
+        <a class="nav-link" href="#owner">Stadion egasi</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="messages-link" href="#messages"><span aria-hidden="true">✉</span><span>Mening xabarlarim</span><span class="message-count" id="message-count">0</span></a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Rang rejimini almashtirish" title="Kunduzgi/tungi rejim"><span class="theme-icon" aria-hidden="true">☼</span></button>
+        <button class="mobile-menu" id="mobile-menu" type="button" aria-label="Navigatsiyani ochish" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-shell" aria-label="ARENA PRO tanishtiruvi">
+      <div class="hero-slider" id="hero-slider" aria-roledescription="carousel" aria-label="Stadion haqida slaydlar">
+        <div class="hero-slides">
+          <article class="hero-slide is-active" data-slide="0" aria-hidden="false" style="--slide-image:url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&amp;fit=crop&amp;w=2000&amp;q=85')">
+            <div class="slide-content">
+              <span class="eyebrow"><span class="live-dot"></span> BUVAYDADAGI FUTBOL MANZILI</span>
+              <h1>ARENA PRO-ga<br><span>xush kelibsiz!</span></h1>
+              <p>Har bir o‘yin — yangi hikoya. Maydoningiz vaqti sizni kutmoqda.</p>
+              <a class="button button-primary" href="#booking">Maydonni band qilish <span aria-hidden="true">↗</span></a>
+              <div class="hero-meta"><span>01</span><i></i><span>04</span><span class="meta-label">O‘YINNI HIS QILING</span></div>
+            </div>
+            <div class="wolf-stamp" aria-hidden="true"><span class="wolf-emoji">🐺</span><span class="jersey-number">7</span><small>OQ BO‘RI</small></div>
+            <span class="slide-caption">ARENA PRO MINI STADION</span>
+          </article>
+          <article class="hero-slide" data-slide="1" aria-hidden="true" style="--slide-image:url('https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&amp;fit=crop&amp;w=2000&amp;q=85')">
+            <div class="slide-content">
+              <span class="eyebrow"><span class="live-dot"></span> SIFATLI MAYDON • KATTA HAYAJON</span>
+              <h2>Buvaydada eng<br><span>zo‘r maydon!</span></h2>
+              <p>Do‘stlaringizni to‘plang — unutilmas o‘yin shu yerdan boshlanadi.</p>
+              <a class="button button-primary" href="#booking">Bo‘sh vaqtlarni ko‘rish <span aria-hidden="true">↗</span></a>
+              <div class="hero-meta"><span>02</span><i></i><span>04</span><span class="meta-label">MAYDON SIZNIKI</span></div>
+            </div>
+            <div class="wolf-stamp" aria-hidden="true"><span class="wolf-emoji">🐺</span><span class="jersey-number">7</span><small>OQ BO‘RI</small></div>
+            <span class="slide-caption">HAR BIR GOL — YANGI HAYAJON</span>
+          </article>
+          <article class="hero-slide" data-slide="2" aria-hidden="true" style="--slide-image:url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&amp;fit=crop&amp;w=2000&amp;q=85')">
+            <div class="slide-content">
+              <span class="eyebrow"><span class="live-dot"></span> VAQTINGIZNI OLDINDAN REJALANG</span>
+              <h2>O‘z vaqtingizni<br><span>band qiling!</span></h2>
+              <p>Qulay sana va vaqtni tanlang. Maydon siz uchun tayyor bo‘ladi.</p>
+              <a class="button button-primary" href="#booking">Hozir band qilish <span aria-hidden="true">↗</span></a>
+              <div class="hero-meta"><span>03</span><i></i><span>04</span><span class="meta-label">O‘YIN VAQTI</span></div>
+            </div>
+            <div class="wolf-stamp" aria-hidden="true"><span class="wolf-emoji">🐺</span><span class="jersey-number">7</span><small>OQ BO‘RI</small></div>
+            <span class="slide-caption">KUNDUZI 150 000 SO‘M · KECHQURUN 200 000 SO‘M</span>
+          </article>
+          <article class="hero-slide" data-slide="3" aria-hidden="true" style="--slide-image:url('https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&amp;fit=crop&amp;w=2000&amp;q=85')">
+            <div class="slide-content">
+              <span class="eyebrow"><span class="live-dot"></span> G‘ALABA SHU YERDA BOSHLANADI</span>
+              <h2>Yorqin g‘alabalar<br><span>makoni!</span></h2>
+              <p>Oq Bo‘ri ruhi bilan maydonga chiqing va g‘alabani nishonlang.</p>
+              <a class="button button-primary" href="#booking">O‘yinni boshlash <span aria-hidden="true">↗</span></a>
+              <div class="hero-meta"><span>04</span><i></i><span>04</span><span class="meta-label">STADION EGASI: YAXYOBEK</span></div>
+            </div>
+            <div class="wolf-stamp" aria-hidden="true"><span class="wolf-emoji">🐺</span><span class="jersey-number">7</span><small>OQ BO‘RI</small></div>
+            <span class="slide-caption">DO‘STLAR BILAN G‘ALABA LAZZATI</span>
+          </article>
+        </div>
+        <button class="slider-arrow slider-prev" id="slider-prev" type="button" aria-label="Oldingi slayd"><span aria-hidden="true">←</span></button>
+        <button class="slider-arrow slider-next" id="slider-next" type="button" aria-label="Keyingi slayd"><span aria-hidden="true">→</span></button>
+        <div class="slider-dots" id="slider-dots" aria-label="Slaydni tanlash">
+          <button class="slider-dot is-active" type="button" aria-label="1-slayd" aria-current="true"></button>
+          <button class="slider-dot" type="button" aria-label="2-slayd" aria-current="false"></button>
+          <button class="slider-dot" type="button" aria-label="3-slayd" aria-current="false"></button>
+          <button class="slider-dot" type="button" aria-label="4-slayd" aria-current="false"></button>
+        </div>
+        <div class="slider-progress" aria-hidden="true"><span id="slider-progress"></span></div>
+      </div>
+      <div class="hero-bottomline"><span><b>01</b> / FUTBOL — BU YERDA BOSHLANADI</span><span class="scroll-hint">PASTGA AYLANING <i aria-hidden="true">↓</i></span></div>
+    </section>
+
+    <section class="booking-section section-wrap" id="booking">
+      <div class="section-heading">
+        <div><span class="section-kicker">REJALASHTIRING · O‘YNANG · G‘ALABA QILING</span><h2>Stadion band qilish</h2></div>
+        <p>O‘zingizga mos sana va bo‘sh vaqtni tanlang.<br>Qolganini biz tayyorlaymiz.</p>
+      </div>
+      <div class="booking-layout">
+        <div class="booking-panel panel">
+          <div class="panel-top"><div><span class="panel-index">01 / SANA</span><h3>O‘yin kunini tanlang</h3></div><span class="calendar-icon" aria-hidden="true">▦</span></div>
+          <label class="field-label" for="booking-date">Sana</label>
+          <input class="date-input" type="date" id="booking-date" name="booking-date">
+          <div class="date-note"><span class="check-icon" aria-hidden="true">✓</span> Bugundan boshlab band qilish mumkin</div>
+          <div class="schedule-head"><div><span class="panel-index">02 / VAQT</span><h3>Bo‘sh vaqtlar</h3></div><span class="schedule-range">08:00 — 24:00</span></div>
+          <div class="slot-legend" aria-label="Vaqt holati"><span><i class="legend-dot available"></i> Bo‘sh</span><span><i class="legend-dot pending"></i> Kutilmoqda</span><span><i class="legend-dot booked"></i> Band</span></div>
+          <div class="time-slots" id="time-slots" aria-label="Vaqt slotlari"></div>
+          <div class="selected-summary" id="selected-summary" aria-live="polite">Davom etish uchun bo‘sh vaqtni tanlang.</div>
+          <button class="button button-primary payment-button" id="payment-button" type="button" disabled>To‘lov qilish <span aria-hidden="true">→</span></button>
+          <p class="demo-note">To‘lov bosqichi hozircha namoyish rejimida.</p>
+        </div>
+        <aside class="booking-aside">
+          <div class="price-card panel">
+            <span class="panel-index">O‘YIN NARXI</span>
+            <h3>Maydon narxlari</h3>
+            <div class="price-row"><span><i class="price-sun" aria-hidden="true">☼</i> Kunduzgi</span><strong>150 000 <small>so‘m</small></strong></div>
+            <div class="price-row"><span><i class="price-moon" aria-hidden="true">☾</i> Kechqurun</span><strong>200 000 <small>so‘m</small></strong></div>
+            <p class="price-footnote">Bir soatlik o‘yin uchun</p>
+          </div>
+          <div class="aside-card">
+            <div class="aside-icon" aria-hidden="true">⚽</div><div><strong>O‘yin kayfiyati tayyor</strong><p>Do‘stlaringizga xabar bering va jamoangizni yig‘ing.</p></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="info-section section-wrap" id="location">
+      <div class="section-heading">
+        <div><span class="section-kicker">BIZNI TOPING</span><h2>O‘yin manzili</h2></div>
+        <p>Maydonga kelish oson.<br>Yo‘lingizni oldindan rejalashtiring.</p>
+      </div>
+      <div class="info-grid">
+        <article class="location-card panel">
+          <div class="location-details"><span class="panel-index">ARENA PRO MINI STADION</span><h3>Buvayda tumani,<br>Yangiqadam qishlog‘i</h3><p>Buyuk Ipak yo‘li yaqinida</p><a class="text-link" href="https://maps.google.com/?q=Yangiqadam+Buvayda+Uzbekistan" target="_blank" rel="noopener noreferrer">Xaritada ochish <span aria-hidden="true">↗</span></a></div>
+          <div class="map-art" aria-label="Lokatsiya xaritasi"><div class="map-grid"></div><span class="map-road road-one"></span><span class="map-road road-two"></span><span class="map-pin" aria-hidden="true">●</span><span class="map-label">ARENA PRO</span></div>
+        </article>
+        <article class="amenities-card panel">
+          <span class="panel-index">QULAYLIK SIZ UCHUN</span><h3>Maydonda bor</h3>
+          <ul class="amenities-list">
+            <li><span class="amenity-icon" aria-hidden="true">✦</span><span><strong>Zamonaviy maydon</strong><small>O‘yin uchun tayyor futbol qoplami</small></span></li>
+            <li><span class="amenity-icon" aria-hidden="true">◷</span><span><strong>Kechki yoritish</strong><small>Kechki o‘yinlar uchun qulay</small></span></li>
+            <li><span class="amenity-icon" aria-hidden="true">◎</span><span><strong>Qulay joylashuv</strong><small>Buyuk Ipak yo‘li yaqinida</small></span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="owner-section section-wrap" id="owner">
+      <div class="owner-card panel">
+        <div class="owner-intro"><span class="section-kicker">SAVOLLARINGIZ BORMI?</span><h2>Stadion egasi</h2><p>Band qilish va maydon bo‘yicha bog‘laning.</p></div>
+        <form class="owner-form" id="owner-form">
+          <label><span>Ism</span><input id="owner-name" name="owner-name" value="Yaxyobek" autocomplete="name" disabled></label>
+          <label><span>Telefon raqami</span><input id="owner-phone" name="owner-phone" type="tel" placeholder="+998 __ ___ __ __" autocomplete="tel" disabled></label>
+          <button class="button button-outline" id="edit-owner" type="button">Ma’lumotlarni tahrirlash</button>
+        </form>
+      </div>
+    </section>
+    <section class="messages-section section-wrap" id="messages" aria-label="Mening xabarlarim">
+      <div class="messages-banner"><div><span class="section-kicker">SIZNING ARENA PRO</span><h2>Mening xabarlarim</h2><p id="messages-empty">Band qilish va yangiliklar haqidagi xabarlar shu yerda ko‘rinadi.</p></div><span class="messages-bubble" aria-hidden="true">✉</span></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-copy"><strong>ARENA <em>PRO</em></strong><small>MINI STADION</small></span></a><span>© <span id="current-year"></span> ARENA PRO · Futbol — bizni birlashtiradi.</span><a href="#top" class="back-top">Yuqoriga ↑</a></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
